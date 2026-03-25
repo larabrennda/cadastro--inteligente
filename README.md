@@ -1,4 +1,3 @@
-# cadastro--inteligente
 # Formulário de Cadastro
 
 Formulário com validação usando HTML, CSS e JavaScript puro.
